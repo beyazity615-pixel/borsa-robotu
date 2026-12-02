@@ -9590,5 +9590,47 @@
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
         "status": "OPEN"
+    },
+    {
+        "id": "ALARK_20261202_041323",
+        "timestamp": "2026-12-02 04:13:23",
+        "date": "2026-12-02",
+        "symbol": "ALARK",
+        "entry_price": 109.0,
+        "tp_price": 112.92,
+        "sl_price": 106.38,
+        "rsi": 69.60507011439634,
+        "adx": 34.75188132805589,
+        "tv_rec": "STRONG_BUY",
+        "sector": "Holding",
+        "status": "OPEN"
+    },
+    {
+        "id": "ISATR_20261202_041323",
+        "timestamp": "2026-12-02 04:13:23",
+        "date": "2026-12-02",
+        "symbol": "ISATR",
+        "entry_price": 4950000.0,
+        "tp_price": 5128200.0,
+        "sl_price": 4831200.0,
+        "rsi": 71.79092369952785,
+        "adx": 76.12037122513168,
+        "tv_rec": "BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
+    },
+    {
+        "id": "TAVHL_20261202_041324",
+        "timestamp": "2026-12-02 04:13:24",
+        "date": "2026-12-02",
+        "symbol": "TAVHL",
+        "entry_price": 298.25,
+        "tp_price": 308.99,
+        "sl_price": 291.09,
+        "rsi": 67.74749880778852,
+        "adx": 30.475058984148085,
+        "tv_rec": "BUY",
+        "sector": "Ulaştırma",
+        "status": "OPEN"
     }
 ]
