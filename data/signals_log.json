@@ -9660,5 +9660,47 @@
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
         "status": "OPEN"
+    },
+    {
+        "id": "ISATR_20261203_085152",
+        "timestamp": "2026-12-03 08:51:52",
+        "date": "2026-12-03",
+        "symbol": "ISATR",
+        "entry_price": 4950000.0,
+        "tp_price": 5128200.0,
+        "sl_price": 4831200.0,
+        "rsi": 71.79092369952785,
+        "adx": 76.12037122513168,
+        "tv_rec": "BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
+    },
+    {
+        "id": "GARAN_20261203_085152",
+        "timestamp": "2026-12-03 08:51:52",
+        "date": "2026-12-03",
+        "symbol": "GARAN",
+        "entry_price": 143.2,
+        "tp_price": 148.36,
+        "sl_price": 139.76,
+        "rsi": 60.07515354771721,
+        "adx": 22.005401481636884,
+        "tv_rec": "BUY",
+        "sector": "Bankacılık",
+        "status": "OPEN"
+    },
+    {
+        "id": "TAVHL_20261203_085153",
+        "timestamp": "2026-12-03 08:51:53",
+        "date": "2026-12-03",
+        "symbol": "TAVHL",
+        "entry_price": 304.0,
+        "tp_price": 314.94,
+        "sl_price": 296.7,
+        "rsi": 63.88558009001804,
+        "adx": 32.429634768996344,
+        "tv_rec": "BUY",
+        "sector": "Ulaştırma",
+        "status": "OPEN"
     }
 ]
