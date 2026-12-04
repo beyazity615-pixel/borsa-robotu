@@ -9730,5 +9730,33 @@
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
         "status": "OPEN"
+    },
+    {
+        "id": "ASUZU_20261204_155019",
+        "timestamp": "2026-12-04 15:50:19",
+        "date": "2026-12-04",
+        "symbol": "ASUZU",
+        "entry_price": 41.32,
+        "tp_price": 42.81,
+        "sl_price": 40.33,
+        "rsi": 52.85873061226978,
+        "adx": 25.18839599557759,
+        "tv_rec": "BUY",
+        "sector": "Otomotiv",
+        "status": "OPEN"
+    },
+    {
+        "id": "ISATR_20261204_155020",
+        "timestamp": "2026-12-04 15:50:20",
+        "date": "2026-12-04",
+        "symbol": "ISATR",
+        "entry_price": 4950000.0,
+        "tp_price": 5128200.0,
+        "sl_price": 4831200.0,
+        "rsi": 71.79092369952785,
+        "adx": 76.12037122513168,
+        "tv_rec": "BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
     }
 ]
