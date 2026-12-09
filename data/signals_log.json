@@ -9842,5 +9842,33 @@
         "tv_rec": "BUY",
         "sector": "Otomotiv",
         "status": "OPEN"
+    },
+    {
+        "id": "ISATR_20261209_011911",
+        "timestamp": "2026-12-09 01:19:11",
+        "date": "2026-12-09",
+        "symbol": "ISATR",
+        "entry_price": 4950000.0,
+        "tp_price": 5128200.0,
+        "sl_price": 4831200.0,
+        "rsi": 71.79092369952785,
+        "adx": 76.12037122513168,
+        "tv_rec": "BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
+    },
+    {
+        "id": "TOASO_20261209_011912",
+        "timestamp": "2026-12-09 01:19:12",
+        "date": "2026-12-09",
+        "symbol": "TOASO",
+        "entry_price": 252.0,
+        "tp_price": 261.07,
+        "sl_price": 245.95,
+        "rsi": 58.60063000176079,
+        "adx": 23.737835026950865,
+        "tv_rec": "BUY",
+        "sector": "Otomotiv",
+        "status": "OPEN"
     }
 ]
