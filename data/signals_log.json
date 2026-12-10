@@ -9898,5 +9898,47 @@
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
         "status": "OPEN"
+    },
+    {
+        "id": "ALCAR_20261210_235504",
+        "timestamp": "2026-12-10 23:55:04",
+        "date": "2026-12-10",
+        "symbol": "ALCAR",
+        "entry_price": 621.0,
+        "tp_price": 643.36,
+        "sl_price": 606.1,
+        "rsi": 62.15073482553478,
+        "adx": 58.29825214119152,
+        "tv_rec": "STRONG_BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
+    },
+    {
+        "id": "CCOLA_20261210_235505",
+        "timestamp": "2026-12-10 23:55:05",
+        "date": "2026-12-10",
+        "symbol": "CCOLA",
+        "entry_price": 78.6,
+        "tp_price": 81.43,
+        "sl_price": 76.71,
+        "rsi": 54.468732902274304,
+        "adx": 27.732498516678326,
+        "tv_rec": "BUY",
+        "sector": "İçecek",
+        "status": "OPEN"
+    },
+    {
+        "id": "PGSUS_20261210_235506",
+        "timestamp": "2026-12-10 23:55:06",
+        "date": "2026-12-10",
+        "symbol": "PGSUS",
+        "entry_price": 149.4,
+        "tp_price": 154.78,
+        "sl_price": 145.81,
+        "rsi": 61.00317636383336,
+        "adx": 36.73710919605919,
+        "tv_rec": "BUY",
+        "sector": "Ulaştırma",
+        "status": "OPEN"
     }
 ]
