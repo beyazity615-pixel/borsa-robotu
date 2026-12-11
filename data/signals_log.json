@@ -9940,5 +9940,33 @@
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
         "status": "OPEN"
+    },
+    {
+        "id": "ISATR_20261211_073754",
+        "timestamp": "2026-12-11 07:37:54",
+        "date": "2026-12-11",
+        "symbol": "ISATR",
+        "entry_price": 4950000.0,
+        "tp_price": 5128200.0,
+        "sl_price": 4831200.0,
+        "rsi": 71.79092369952785,
+        "adx": 76.12037122513168,
+        "tv_rec": "BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
+    },
+    {
+        "id": "PGSUS_20261211_073755",
+        "timestamp": "2026-12-11 07:37:55",
+        "date": "2026-12-11",
+        "symbol": "PGSUS",
+        "entry_price": 151.4,
+        "tp_price": 156.85,
+        "sl_price": 147.77,
+        "rsi": 70.62980660514958,
+        "adx": 40.38852696302143,
+        "tv_rec": "STRONG_BUY",
+        "sector": "Ulaştırma",
+        "status": "OPEN"
     }
 ]
