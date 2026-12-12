@@ -9968,5 +9968,47 @@
         "tv_rec": "STRONG_BUY",
         "sector": "Ulaştırma",
         "status": "OPEN"
+    },
+    {
+        "id": "ISATR_20261212_002015",
+        "timestamp": "2026-12-12 00:20:15",
+        "date": "2026-12-12",
+        "symbol": "ISATR",
+        "entry_price": 4950000.0,
+        "tp_price": 5128200.0,
+        "sl_price": 4831200.0,
+        "rsi": 71.79092369952785,
+        "adx": 76.12037122513168,
+        "tv_rec": "BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
+    },
+    {
+        "id": "GARAN_20261212_002015",
+        "timestamp": "2026-12-12 00:20:15",
+        "date": "2026-12-12",
+        "symbol": "GARAN",
+        "entry_price": 138.8,
+        "tp_price": 143.8,
+        "sl_price": 135.47,
+        "rsi": 62.044661291435204,
+        "adx": 23.601814557660397,
+        "tv_rec": "BUY",
+        "sector": "Bankacılık",
+        "status": "OPEN"
+    },
+    {
+        "id": "PGSUS_20261212_002016",
+        "timestamp": "2026-12-12 00:20:16",
+        "date": "2026-12-12",
+        "symbol": "PGSUS",
+        "entry_price": 158.9,
+        "tp_price": 164.62,
+        "sl_price": 155.09,
+        "rsi": 70.65190196343772,
+        "adx": 62.91466599949436,
+        "tv_rec": "BUY",
+        "sector": "Ulaştırma",
+        "status": "OPEN"
     }
 ]
