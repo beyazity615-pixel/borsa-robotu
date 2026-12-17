@@ -10486,5 +10486,47 @@
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
         "status": "OPEN"
+    },
+    {
+        "id": "ALARK_20261217_194550",
+        "timestamp": "2026-12-17 19:45:50",
+        "date": "2026-12-17",
+        "symbol": "ALARK",
+        "entry_price": 105.6,
+        "tp_price": 109.4,
+        "sl_price": 103.07,
+        "rsi": 61.92072751394875,
+        "adx": 28.55947457176932,
+        "tv_rec": "BUY",
+        "sector": "Holding",
+        "status": "OPEN"
+    },
+    {
+        "id": "BIMAS_20261217_194551",
+        "timestamp": "2026-12-17 19:45:51",
+        "date": "2026-12-17",
+        "symbol": "BIMAS",
+        "entry_price": 392.25,
+        "tp_price": 406.37,
+        "sl_price": 382.84,
+        "rsi": 59.45623768273763,
+        "adx": 28.873909385415047,
+        "tv_rec": "STRONG_BUY",
+        "sector": "Perakende",
+        "status": "OPEN"
+    },
+    {
+        "id": "ISATR_20261217_194551",
+        "timestamp": "2026-12-17 19:45:51",
+        "date": "2026-12-17",
+        "symbol": "ISATR",
+        "entry_price": 4950000.0,
+        "tp_price": 5128200.0,
+        "sl_price": 4831200.0,
+        "rsi": 71.79092369952785,
+        "adx": 76.12037122513168,
+        "tv_rec": "BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
     }
 ]
