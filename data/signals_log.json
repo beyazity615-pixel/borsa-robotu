@@ -10598,5 +10598,61 @@
         "tv_rec": "STRONG_BUY",
         "sector": "Ulaştırma",
         "status": "OPEN"
+    },
+    {
+        "id": "ASELS_20261218_182711",
+        "timestamp": "2026-12-18 18:27:11",
+        "date": "2026-12-18",
+        "symbol": "ASELS",
+        "entry_price": 354.25,
+        "tp_price": 367.0,
+        "sl_price": 345.75,
+        "rsi": 71.82787599025352,
+        "adx": 26.42422481920967,
+        "tv_rec": "STRONG_BUY",
+        "sector": "Savunma/Sanayi",
+        "status": "OPEN"
+    },
+    {
+        "id": "ISATR_20261218_182712",
+        "timestamp": "2026-12-18 18:27:12",
+        "date": "2026-12-18",
+        "symbol": "ISATR",
+        "entry_price": 4950000.0,
+        "tp_price": 5128200.0,
+        "sl_price": 4831200.0,
+        "rsi": 71.79092369952785,
+        "adx": 76.12037122513168,
+        "tv_rec": "BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
+    },
+    {
+        "id": "GARAN_20261218_182712",
+        "timestamp": "2026-12-18 18:27:12",
+        "date": "2026-12-18",
+        "symbol": "GARAN",
+        "entry_price": 139.8,
+        "tp_price": 144.83,
+        "sl_price": 136.44,
+        "rsi": 57.71126721439116,
+        "adx": 23.236740907723025,
+        "tv_rec": "STRONG_BUY",
+        "sector": "Bankacılık",
+        "status": "OPEN"
+    },
+    {
+        "id": "THYAO_20261218_182713",
+        "timestamp": "2026-12-18 18:27:13",
+        "date": "2026-12-18",
+        "symbol": "THYAO",
+        "entry_price": 337.75,
+        "tp_price": 349.91,
+        "sl_price": 329.64,
+        "rsi": 65.18344604621805,
+        "adx": 35.83532988169188,
+        "tv_rec": "STRONG_BUY",
+        "sector": "Ulaştırma",
+        "status": "OPEN"
     }
 ]
