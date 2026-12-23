@@ -10836,5 +10836,33 @@
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
         "status": "OPEN"
+    },
+    {
+        "id": "ISATR_20261223_144436",
+        "timestamp": "2026-12-23 14:44:36",
+        "date": "2026-12-23",
+        "symbol": "ISATR",
+        "entry_price": 4950000.0,
+        "tp_price": 5128200.0,
+        "sl_price": 4831200.0,
+        "rsi": 71.79092369952785,
+        "adx": 76.12037122513168,
+        "tv_rec": "BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
+    },
+    {
+        "id": "THYAO_20261223_144437",
+        "timestamp": "2026-12-23 14:44:37",
+        "date": "2026-12-23",
+        "symbol": "THYAO",
+        "entry_price": 339.25,
+        "tp_price": 351.46,
+        "sl_price": 331.11,
+        "rsi": 52.606333850254295,
+        "adx": 32.312523192851025,
+        "tv_rec": "BUY",
+        "sector": "Ulaştırma",
+        "status": "OPEN"
     }
 ]
