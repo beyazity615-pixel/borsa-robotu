@@ -10962,5 +10962,33 @@
         "tv_rec": "STRONG_BUY",
         "sector": "Demir-Çelik",
         "status": "OPEN"
+    },
+    {
+        "id": "ISATR_20261224_201953",
+        "timestamp": "2026-12-24 20:19:53",
+        "date": "2026-12-24",
+        "symbol": "ISATR",
+        "entry_price": 4950000.0,
+        "tp_price": 5128200.0,
+        "sl_price": 4831200.0,
+        "rsi": 71.79092369952785,
+        "adx": 76.12037122513168,
+        "tv_rec": "BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
+    },
+    {
+        "id": "DOHOL_20261224_201954",
+        "timestamp": "2026-12-24 20:19:54",
+        "date": "2026-12-24",
+        "symbol": "DOHOL",
+        "entry_price": 18.35,
+        "tp_price": 19.01,
+        "sl_price": 17.91,
+        "rsi": 61.820382727074175,
+        "adx": 26.11321518678647,
+        "tv_rec": "STRONG_BUY",
+        "sector": "Holding",
+        "status": "OPEN"
     }
 ]
