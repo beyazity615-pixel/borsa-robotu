@@ -11046,5 +11046,33 @@
         "tv_rec": "BUY",
         "sector": "Savunma/Teknoloji",
         "status": "OPEN"
+    },
+    {
+        "id": "ISATR_20261225_201357",
+        "timestamp": "2026-12-25 20:13:57",
+        "date": "2026-12-25",
+        "symbol": "ISATR",
+        "entry_price": 4950000.0,
+        "tp_price": 5128200.0,
+        "sl_price": 4831200.0,
+        "rsi": 71.79092369952785,
+        "adx": 76.12037122513168,
+        "tv_rec": "BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
+    },
+    {
+        "id": "DOHOL_20261225_201358",
+        "timestamp": "2026-12-25 20:13:58",
+        "date": "2026-12-25",
+        "symbol": "DOHOL",
+        "entry_price": 18.76,
+        "tp_price": 19.44,
+        "sl_price": 18.31,
+        "rsi": 67.84056459092986,
+        "adx": 35.75999981425034,
+        "tv_rec": "BUY",
+        "sector": "Holding",
+        "status": "OPEN"
     }
 ]
