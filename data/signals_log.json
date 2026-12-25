@@ -11018,5 +11018,33 @@
         "tv_rec": "STRONG_BUY",
         "sector": "Holding",
         "status": "OPEN"
+    },
+    {
+        "id": "VERUS_20261225_143810",
+        "timestamp": "2026-12-25 14:38:10",
+        "date": "2026-12-25",
+        "symbol": "VERUS",
+        "entry_price": 483.5,
+        "tp_price": 500.91,
+        "sl_price": 471.9,
+        "rsi": 67.725206340102,
+        "adx": 64.82727056363545,
+        "tv_rec": "STRONG_BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
+    },
+    {
+        "id": "FORTE_20261225_143810",
+        "timestamp": "2026-12-25 14:38:10",
+        "date": "2026-12-25",
+        "symbol": "FORTE",
+        "entry_price": 84.3,
+        "tp_price": 87.33,
+        "sl_price": 82.28,
+        "rsi": 67.1888785792957,
+        "adx": 36.331024733564426,
+        "tv_rec": "BUY",
+        "sector": "Savunma/Teknoloji",
+        "status": "OPEN"
     }
 ]
