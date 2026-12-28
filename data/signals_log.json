@@ -11102,5 +11102,33 @@
         "tv_rec": "BUY",
         "sector": "Holding",
         "status": "OPEN"
+    },
+    {
+        "id": "ISATR_20261228_173800",
+        "timestamp": "2026-12-28 17:38:00",
+        "date": "2026-12-28",
+        "symbol": "ISATR",
+        "entry_price": 4950000.0,
+        "tp_price": 5128200.0,
+        "sl_price": 4831200.0,
+        "rsi": 71.79092369952785,
+        "adx": 76.12037122513168,
+        "tv_rec": "BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
+    },
+    {
+        "id": "HALKB_20261228_173803",
+        "timestamp": "2026-12-28 17:38:03",
+        "date": "2026-12-28",
+        "symbol": "HALKB",
+        "entry_price": 39.24,
+        "tp_price": 40.65,
+        "sl_price": 38.3,
+        "rsi": 59.54521946722439,
+        "adx": 36.41652757380617,
+        "tv_rec": "BUY",
+        "sector": "Bankacılık",
+        "status": "OPEN"
     }
 ]
