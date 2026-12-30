@@ -11424,5 +11424,33 @@
         "tv_rec": "BUY",
         "sector": "Otomotiv",
         "status": "OPEN"
+    },
+    {
+        "id": "ISATR_20261230_211306",
+        "timestamp": "2026-12-30 21:13:06",
+        "date": "2026-12-30",
+        "symbol": "ISATR",
+        "entry_price": 4950000.0,
+        "tp_price": 5128200.0,
+        "sl_price": 4831200.0,
+        "rsi": 71.79092369952785,
+        "adx": 76.12037122513168,
+        "tv_rec": "BUY",
+        "sector": "Genel Sanayi / Finans",
+        "status": "OPEN"
+    },
+    {
+        "id": "FORTE_20261230_211306",
+        "timestamp": "2026-12-30 21:13:06",
+        "date": "2026-12-30",
+        "symbol": "FORTE",
+        "entry_price": 87.95,
+        "tp_price": 91.12,
+        "sl_price": 85.84,
+        "rsi": 66.78399776608296,
+        "adx": 28.310037764769607,
+        "tv_rec": "BUY",
+        "sector": "Savunma/Teknoloji",
+        "status": "OPEN"
     }
 ]
