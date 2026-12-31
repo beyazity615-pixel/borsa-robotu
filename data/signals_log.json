@@ -8875,7 +8875,9 @@
         "adx": 41.85793614988983,
         "tv_rec": "STRONG_BUY",
         "sector": "Kimya",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 10.22,
+        "net_return_pct": -2.44
     },
     {
         "id": "BIMAS_20261113_212642",
@@ -8889,7 +8891,9 @@
         "adx": 27.450337423198718,
         "tv_rec": "BUY",
         "sector": "Perakende",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 419.75,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261113_212643",
@@ -8903,7 +8907,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ENJSA_20261113_212644",
@@ -8917,7 +8923,9 @@
         "adx": 32.12176791691603,
         "tv_rec": "STRONG_BUY",
         "sector": "Enerji",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 115.0,
+        "net_return_pct": -2.4
     },
     {
         "id": "FORTE_20261113_212644",
@@ -8931,7 +8939,9 @@
         "adx": 28.456799754890934,
         "tv_rec": "BUY",
         "sector": "Savunma/Teknoloji",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 88.9,
+        "net_return_pct": -2.4
     },
     {
         "id": "AKSA_20261113_212753",
@@ -8945,7 +8955,9 @@
         "adx": 41.85793614988983,
         "tv_rec": "STRONG_BUY",
         "sector": "Kimya",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 10.22,
+        "net_return_pct": -2.44
     },
     {
         "id": "BIMAS_20261113_212754",
@@ -8959,7 +8971,9 @@
         "adx": 27.450337423198718,
         "tv_rec": "BUY",
         "sector": "Perakende",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 419.75,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261113_212754",
@@ -8973,7 +8987,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ENJSA_20261113_212755",
@@ -8987,7 +9003,9 @@
         "adx": 32.12176791691603,
         "tv_rec": "STRONG_BUY",
         "sector": "Enerji",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 115.0,
+        "net_return_pct": -2.4
     },
     {
         "id": "FORTE_20261113_212756",
@@ -9001,7 +9019,9 @@
         "adx": 28.456799754890934,
         "tv_rec": "BUY",
         "sector": "Savunma/Teknoloji",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 88.9,
+        "net_return_pct": -2.4
     },
     {
         "id": "ISATR_20261116_165351",
@@ -9015,7 +9035,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "KONTR_20261116_165351",
@@ -9029,7 +9051,9 @@
         "adx": 32.33025663920567,
         "tv_rec": "BUY",
         "sector": "Teknoloji",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 1.54,
+        "net_return_pct": -2.32
     },
     {
         "id": "PGSUS_20261116_165351",
@@ -9043,7 +9067,9 @@
         "adx": 24.830695839441844,
         "tv_rec": "STRONG_BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 170.3,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261116_234503",
@@ -9057,7 +9083,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "KONTR_20261116_234504",
@@ -9071,7 +9099,9 @@
         "adx": 32.33025663920567,
         "tv_rec": "BUY",
         "sector": "Teknoloji",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 1.54,
+        "net_return_pct": -2.32
     },
     {
         "id": "PGSUS_20261116_234504",
@@ -9085,7 +9115,9 @@
         "adx": 24.830695839441844,
         "tv_rec": "STRONG_BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 170.3,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261117_164800",
@@ -9099,7 +9131,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "KONTR_20261117_164801",
@@ -9113,7 +9147,9 @@
         "adx": 28.996690739532188,
         "tv_rec": "STRONG_BUY",
         "sector": "Teknoloji",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 1.54,
+        "net_return_pct": -2.31
     },
     {
         "id": "ISATR_20261117_230147",
@@ -9127,7 +9163,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "KONTR_20261117_230148",
@@ -9141,7 +9179,9 @@
         "adx": 28.996690739532188,
         "tv_rec": "STRONG_BUY",
         "sector": "Teknoloji",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 1.54,
+        "net_return_pct": -2.31
     },
     {
         "id": "ISATR_20261118_161931",
@@ -9155,7 +9195,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "KONTR_20261118_161932",
@@ -9169,7 +9211,9 @@
         "adx": 34.15881512622116,
         "tv_rec": "BUY",
         "sector": "Teknoloji",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 1.54,
+        "net_return_pct": -2.55
     },
     {
         "id": "ISATR_20261118_223644",
@@ -9183,7 +9227,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "KONTR_20261118_223644",
@@ -9197,7 +9243,9 @@
         "adx": 34.15881512622116,
         "tv_rec": "BUY",
         "sector": "Teknoloji",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 1.54,
+        "net_return_pct": -2.55
     },
     {
         "id": "ISATR_20261119_162822",
@@ -9211,7 +9259,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "THYAO_20261119_162823",
@@ -9225,7 +9275,9 @@
         "adx": 25.881736195099403,
         "tv_rec": "STRONG_BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 344.0,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261119_224029",
@@ -9239,7 +9291,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "THYAO_20261119_224030",
@@ -9253,7 +9307,9 @@
         "adx": 25.881736195099403,
         "tv_rec": "STRONG_BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 344.0,
+        "net_return_pct": 3.6
     },
     {
         "id": "AKSA_20261120_155946",
@@ -9267,7 +9323,9 @@
         "adx": 25.239564730062884,
         "tv_rec": "BUY",
         "sector": "Kimya",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 10.22,
+        "net_return_pct": -2.44
     },
     {
         "id": "ISATR_20261120_155946",
@@ -9281,7 +9339,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "AKSA_20261120_221517",
@@ -9295,7 +9355,9 @@
         "adx": 25.239564730062884,
         "tv_rec": "BUY",
         "sector": "Kimya",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 10.22,
+        "net_return_pct": -2.44
     },
     {
         "id": "ISATR_20261120_221518",
@@ -9309,7 +9371,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261123_190743",
@@ -9323,7 +9387,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "GARAN_20261123_190743",
@@ -9337,7 +9403,9 @@
         "adx": 21.31191176575138,
         "tv_rec": "BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 142.0,
+        "net_return_pct": -2.4
     },
     {
         "id": "TOASO_20261123_190744",
@@ -9351,7 +9419,9 @@
         "adx": 27.984366401608202,
         "tv_rec": "BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 310.0,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261124_021432",
@@ -9365,7 +9435,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "GARAN_20261124_021432",
@@ -9379,7 +9451,9 @@
         "adx": 21.31191176575138,
         "tv_rec": "BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 142.0,
+        "net_return_pct": -2.4
     },
     {
         "id": "TOASO_20261124_021433",
@@ -9393,7 +9467,9 @@
         "adx": 27.984366401608202,
         "tv_rec": "BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 310.0,
+        "net_return_pct": 3.6
     },
     {
         "id": "AKSA_20261124_184605",
@@ -9407,7 +9483,9 @@
         "adx": 47.8976514156614,
         "tv_rec": "BUY",
         "sector": "Kimya",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 10.22,
+        "net_return_pct": -2.43
     },
     {
         "id": "ISATR_20261124_184605",
@@ -9421,7 +9499,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "PGSUS_20261124_184606",
@@ -9435,7 +9515,9 @@
         "adx": 20.616374757072645,
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 170.3,
+        "net_return_pct": 3.6
     },
     {
         "id": "AKSA_20261124_235457",
@@ -9449,7 +9531,9 @@
         "adx": 47.8976514156614,
         "tv_rec": "BUY",
         "sector": "Kimya",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 10.22,
+        "net_return_pct": -2.43
     },
     {
         "id": "ISATR_20261124_235457",
@@ -9463,7 +9547,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "PGSUS_20261124_235458",
@@ -9477,7 +9563,9 @@
         "adx": 20.616374757072645,
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 170.3,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261125_175417",
@@ -9491,7 +9579,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261125_233833",
@@ -9505,7 +9595,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261126_173856",
@@ -9519,7 +9611,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261126_235230",
@@ -9533,7 +9627,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261127_172134",
@@ -9547,7 +9643,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261127_232858",
@@ -9561,7 +9659,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261130_200559",
@@ -9575,7 +9675,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261201_054830",
@@ -9589,7 +9691,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ALARK_20261202_041323",
@@ -9603,7 +9707,9 @@
         "adx": 34.75188132805589,
         "tv_rec": "STRONG_BUY",
         "sector": "Holding",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 109.1,
+        "net_return_pct": 0.09
     },
     {
         "id": "ISATR_20261202_041323",
@@ -9617,7 +9723,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "TAVHL_20261202_041324",
@@ -9631,7 +9739,9 @@
         "adx": 30.475058984148085,
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 288.5,
+        "net_return_pct": -2.4
     },
     {
         "id": "ASUZU_20261202_130648",
@@ -9645,7 +9755,9 @@
         "adx": 53.21322677573844,
         "tv_rec": "BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 36.18,
+        "net_return_pct": -2.41
     },
     {
         "id": "ISATR_20261202_130650",
@@ -9659,7 +9771,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261203_085152",
@@ -9673,7 +9787,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "GARAN_20261203_085152",
@@ -9687,7 +9803,9 @@
         "adx": 22.005401481636884,
         "tv_rec": "BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 142.0,
+        "net_return_pct": -0.84
     },
     {
         "id": "TAVHL_20261203_085153",
@@ -9701,7 +9819,9 @@
         "adx": 32.429634768996344,
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 288.5,
+        "net_return_pct": -2.4
     },
     {
         "id": "ISATR_20261203_171923",
@@ -9715,7 +9835,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261204_065736",
@@ -9729,7 +9851,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ASUZU_20261204_155019",
@@ -9743,7 +9867,9 @@
         "adx": 25.18839599557759,
         "tv_rec": "BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 36.18,
+        "net_return_pct": -2.4
     },
     {
         "id": "ISATR_20261204_155020",
@@ -9757,7 +9883,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ASUZU_20261204_223140",
@@ -9771,7 +9899,9 @@
         "adx": 25.18839599557759,
         "tv_rec": "BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 36.18,
+        "net_return_pct": -2.4
     },
     {
         "id": "ISATR_20261204_223141",
@@ -9785,7 +9915,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261207_203940",
@@ -9799,7 +9931,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261208_042433",
@@ -9813,7 +9947,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261208_192532",
@@ -9827,7 +9963,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "TOASO_20261208_192533",
@@ -9841,7 +9979,9 @@
         "adx": 23.737835026950865,
         "tv_rec": "BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 310.0,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261209_011911",
@@ -9855,7 +9995,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "TOASO_20261209_011912",
@@ -9869,7 +10011,9 @@
         "adx": 23.737835026950865,
         "tv_rec": "BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 310.0,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261209_221428",
@@ -9883,7 +10027,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261210_054310",
@@ -9897,7 +10043,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ALCAR_20261210_235504",
@@ -9911,7 +10059,9 @@
         "adx": 58.29825214119152,
         "tv_rec": "STRONG_BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 689.5,
+        "net_return_pct": 3.6
     },
     {
         "id": "CCOLA_20261210_235505",
@@ -9925,7 +10075,9 @@
         "adx": 27.732498516678326,
         "tv_rec": "BUY",
         "sector": "İçecek",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 78.9,
+        "net_return_pct": 0.38
     },
     {
         "id": "PGSUS_20261210_235506",
@@ -9939,7 +10091,9 @@
         "adx": 36.73710919605919,
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 170.3,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261211_073754",
@@ -9953,7 +10107,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "PGSUS_20261211_073755",
@@ -9967,7 +10123,9 @@
         "adx": 40.38852696302143,
         "tv_rec": "STRONG_BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 170.3,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261212_002015",
@@ -9981,7 +10139,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "GARAN_20261212_002015",
@@ -9995,7 +10155,9 @@
         "adx": 23.601814557660397,
         "tv_rec": "BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 142.0,
+        "net_return_pct": 2.31
     },
     {
         "id": "PGSUS_20261212_002016",
@@ -10009,7 +10171,9 @@
         "adx": 62.91466599949436,
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 170.3,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261212_074421",
@@ -10023,7 +10187,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "GARAN_20261212_074421",
@@ -10037,7 +10203,9 @@
         "adx": 23.601814557660397,
         "tv_rec": "BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 142.0,
+        "net_return_pct": 2.31
     },
     {
         "id": "PGSUS_20261212_074422",
@@ -10051,7 +10219,9 @@
         "adx": 62.91466599949436,
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 170.3,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261215_032451",
@@ -10065,7 +10235,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ALARK_20261215_120144",
@@ -10079,7 +10251,9 @@
         "adx": 39.519929833812526,
         "tv_rec": "BUY",
         "sector": "Holding",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 109.1,
+        "net_return_pct": 3.6
     },
     {
         "id": "BIMAS_20261215_120145",
@@ -10093,7 +10267,9 @@
         "adx": 38.44183185748257,
         "tv_rec": "BUY",
         "sector": "Perakende",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 419.75,
+        "net_return_pct": 3.6
     },
     {
         "id": "BUCIM_20261215_120145",
@@ -10107,7 +10283,9 @@
         "adx": 24.602931246593744,
         "tv_rec": "STRONG_BUY",
         "sector": "Çimento",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 1.46,
+        "net_return_pct": -2.56
     },
     {
         "id": "ISATR_20261215_120146",
@@ -10121,7 +10299,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISDMR_20261215_120146",
@@ -10135,7 +10315,9 @@
         "adx": 31.10754638781268,
         "tv_rec": "STRONG_BUY",
         "sector": "Demir-Çelik",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 52.3,
+        "net_return_pct": 0.77
     },
     {
         "id": "THYAO_20261215_120146",
@@ -10149,7 +10331,9 @@
         "adx": 27.706037499577103,
         "tv_rec": "STRONG_BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 344.0,
+        "net_return_pct": 2.15
     },
     {
         "id": "TOASO_20261215_120147",
@@ -10163,7 +10347,9 @@
         "adx": 25.450442245852923,
         "tv_rec": "BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 310.0,
+        "net_return_pct": 3.6
     },
     {
         "id": "BIMAS_20261216_025254",
@@ -10177,7 +10363,9 @@
         "adx": 45.84430265308892,
         "tv_rec": "STRONG_BUY",
         "sector": "Perakende",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 419.75,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261216_025255",
@@ -10191,7 +10379,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "BUCIM_20261216_025255",
@@ -10205,7 +10395,9 @@
         "adx": 27.01378698067377,
         "tv_rec": "BUY",
         "sector": "Çimento",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 1.46,
+        "net_return_pct": -2.58
     },
     {
         "id": "THYAO_20261216_025256",
@@ -10219,7 +10411,9 @@
         "adx": 26.564047554887942,
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 344.0,
+        "net_return_pct": 1.93
     },
     {
         "id": "TOASO_20261216_025257",
@@ -10233,7 +10427,9 @@
         "adx": 24.977817902972824,
         "tv_rec": "BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 310.0,
+        "net_return_pct": 3.6
     },
     {
         "id": "ASELS_20261216_072351",
@@ -10247,7 +10443,9 @@
         "adx": 21.761694524434105,
         "tv_rec": "STRONG_BUY",
         "sector": "Savunma/Sanayi",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 407.25,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261216_072352",
@@ -10261,7 +10459,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "BUCIM_20261216_072353",
@@ -10275,7 +10475,9 @@
         "adx": 26.540602546012614,
         "tv_rec": "BUY",
         "sector": "Çimento",
-        "status": "OPEN"
+        "status": "LOSS",
+        "eod_close_price": 1.46,
+        "net_return_pct": -2.56
     },
     {
         "id": "ISDMR_20261216_072353",
@@ -10289,7 +10491,9 @@
         "adx": 35.56637812429058,
         "tv_rec": "STRONG_BUY",
         "sector": "Demir-Çelik",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 52.3,
+        "net_return_pct": 0.0
     },
     {
         "id": "THYAO_20261216_072354",
@@ -10303,7 +10507,9 @@
         "adx": 27.86257390597257,
         "tv_rec": "STRONG_BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 344.0,
+        "net_return_pct": 1.33
     },
     {
         "id": "TOASO_20261216_072355",
@@ -10317,7 +10523,9 @@
         "adx": 27.65004811133852,
         "tv_rec": "STRONG_BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 310.0,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261216_175159",
@@ -10331,7 +10539,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261216_223859",
@@ -10345,7 +10555,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ALARK_20261217_140514",
@@ -10359,7 +10571,9 @@
         "adx": 31.72886213778638,
         "tv_rec": "BUY",
         "sector": "Holding",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 109.1,
+        "net_return_pct": 3.6
     },
     {
         "id": "BIMAS_20261217_140514",
@@ -10373,7 +10587,9 @@
         "adx": 30.613223294056773,
         "tv_rec": "BUY",
         "sector": "Perakende",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 419.75,
+        "net_return_pct": 3.6
     },
     {
         "id": "CCOLA_20261217_140515",
@@ -10387,7 +10603,9 @@
         "adx": 26.28282528497391,
         "tv_rec": "BUY",
         "sector": "İçecek",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 78.9,
+        "net_return_pct": -1.74
     },
     {
         "id": "ISATR_20261217_140518",
@@ -10401,7 +10619,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "GARAN_20261217_140518",
@@ -10415,7 +10635,9 @@
         "adx": 28.156818993029002,
         "tv_rec": "BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 142.0,
+        "net_return_pct": 2.45
     },
     {
         "id": "ISDMR_20261217_140519",
@@ -10429,7 +10651,9 @@
         "adx": 21.39610577444922,
         "tv_rec": "STRONG_BUY",
         "sector": "Demir-Çelik",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 52.3,
+        "net_return_pct": 0.29
     },
     {
         "id": "TOASO_20261217_140519",
@@ -10443,7 +10667,9 @@
         "adx": 29.320333866625674,
         "tv_rec": "BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 310.0,
+        "net_return_pct": 3.6
     },
     {
         "id": "ALARK_20261217_190310",
@@ -10457,7 +10683,9 @@
         "adx": 28.55947457176932,
         "tv_rec": "BUY",
         "sector": "Holding",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 109.1,
+        "net_return_pct": 3.31
     },
     {
         "id": "BIMAS_20261217_190310",
@@ -10471,7 +10699,9 @@
         "adx": 28.873909385415047,
         "tv_rec": "STRONG_BUY",
         "sector": "Perakende",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 419.75,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261217_190311",
@@ -10485,7 +10715,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ALARK_20261217_194550",
@@ -10499,7 +10731,9 @@
         "adx": 28.55947457176932,
         "tv_rec": "BUY",
         "sector": "Holding",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 109.1,
+        "net_return_pct": 3.31
     },
     {
         "id": "BIMAS_20261217_194551",
@@ -10513,7 +10747,9 @@
         "adx": 28.873909385415047,
         "tv_rec": "STRONG_BUY",
         "sector": "Perakende",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 419.75,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261217_194551",
@@ -10527,7 +10763,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ASELS_20261218_134359",
@@ -10541,7 +10779,9 @@
         "adx": 21.915087779739647,
         "tv_rec": "STRONG_BUY",
         "sector": "Savunma/Sanayi",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 407.25,
+        "net_return_pct": 3.6
     },
     {
         "id": "GARAN_20261218_134359",
@@ -10555,7 +10795,9 @@
         "adx": 21.922434841436697,
         "tv_rec": "STRONG_BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 142.0,
+        "net_return_pct": 1.5
     },
     {
         "id": "ISATR_20261218_134400",
@@ -10569,7 +10811,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISDMR_20261218_134400",
@@ -10583,7 +10827,9 @@
         "adx": 28.977299504069137,
         "tv_rec": "STRONG_BUY",
         "sector": "Demir-Çelik",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 52.3,
+        "net_return_pct": -0.95
     },
     {
         "id": "THYAO_20261218_134401",
@@ -10597,7 +10843,9 @@
         "adx": 33.67767746308771,
         "tv_rec": "STRONG_BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 344.0,
+        "net_return_pct": 2.08
     },
     {
         "id": "ASELS_20261218_182711",
@@ -10611,7 +10859,9 @@
         "adx": 26.42422481920967,
         "tv_rec": "STRONG_BUY",
         "sector": "Savunma/Sanayi",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 407.25,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261218_182712",
@@ -10625,7 +10875,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "GARAN_20261218_182712",
@@ -10639,7 +10891,9 @@
         "adx": 23.236740907723025,
         "tv_rec": "STRONG_BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 142.0,
+        "net_return_pct": 1.57
     },
     {
         "id": "THYAO_20261218_182713",
@@ -10653,7 +10907,9 @@
         "adx": 35.83532988169188,
         "tv_rec": "STRONG_BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 344.0,
+        "net_return_pct": 1.85
     },
     {
         "id": "ASELS_20261218_194637",
@@ -10667,7 +10923,9 @@
         "adx": 26.42422481920967,
         "tv_rec": "STRONG_BUY",
         "sector": "Savunma/Sanayi",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 407.25,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261218_194638",
@@ -10681,7 +10939,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "GARAN_20261218_194638",
@@ -10695,7 +10955,9 @@
         "adx": 23.236740907723025,
         "tv_rec": "STRONG_BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 142.0,
+        "net_return_pct": 1.57
     },
     {
         "id": "THYAO_20261218_194639",
@@ -10709,7 +10971,9 @@
         "adx": 35.83532988169188,
         "tv_rec": "STRONG_BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 344.0,
+        "net_return_pct": 1.85
     },
     {
         "id": "ISATR_20261221_164534",
@@ -10723,7 +10987,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "PGSUS_20261221_164535",
@@ -10737,7 +11003,9 @@
         "adx": 33.458307997629326,
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 170.3,
+        "net_return_pct": -0.58
     },
     {
         "id": "TOASO_20261221_164535",
@@ -10751,7 +11019,9 @@
         "adx": 26.34357379083677,
         "tv_rec": "STRONG_BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 310.0,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261221_223910",
@@ -10765,7 +11035,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "PGSUS_20261221_223911",
@@ -10779,7 +11051,9 @@
         "adx": 33.458307997629326,
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 170.3,
+        "net_return_pct": -0.58
     },
     {
         "id": "TOASO_20261221_223911",
@@ -10793,7 +11067,9 @@
         "adx": 26.34357379083677,
         "tv_rec": "STRONG_BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 310.0,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261222_145322",
@@ -10807,7 +11083,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261222_204505",
@@ -10821,7 +11099,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261222_205235",
@@ -10835,7 +11115,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "ISATR_20261223_144436",
@@ -10849,7 +11131,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "THYAO_20261223_144437",
@@ -10863,7 +11147,9 @@
         "adx": 32.312523192851025,
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 344.0,
+        "net_return_pct": 1.4
     },
     {
         "id": "ISATR_20261223_201614",
@@ -10877,7 +11163,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "PGSUS_20261223_201615",
@@ -10891,7 +11179,9 @@
         "adx": 23.646100402095847,
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 170.3,
+        "net_return_pct": 1.31
     },
     {
         "id": "ISATR_20261223_204350",
@@ -10905,7 +11195,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "PGSUS_20261223_204350",
@@ -10919,7 +11211,9 @@
         "adx": 23.646100402095847,
         "tv_rec": "BUY",
         "sector": "Ulaştırma",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 170.3,
+        "net_return_pct": 1.31
     },
     {
         "id": "ISATR_20261224_144440",
@@ -10933,7 +11227,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "DOHOL_20261224_144440",
@@ -10947,7 +11243,9 @@
         "adx": 25.318897027283388,
         "tv_rec": "BUY",
         "sector": "Holding",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 19.16,
+        "net_return_pct": 3.62
     },
     {
         "id": "ISDMR_20261224_144441",
@@ -10961,7 +11259,9 @@
         "adx": 24.87117281394216,
         "tv_rec": "STRONG_BUY",
         "sector": "Demir-Çelik",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 52.3,
+        "net_return_pct": 1.26
     },
     {
         "id": "ISATR_20261224_201953",
@@ -10975,7 +11275,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "DOHOL_20261224_201954",
@@ -10989,7 +11291,9 @@
         "adx": 26.11321518678647,
         "tv_rec": "STRONG_BUY",
         "sector": "Holding",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 19.16,
+        "net_return_pct": 3.6
     },
     {
         "id": "ISATR_20261224_204058",
@@ -11003,7 +11307,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "DOHOL_20261224_204059",
@@ -11017,7 +11323,9 @@
         "adx": 26.11321518678647,
         "tv_rec": "STRONG_BUY",
         "sector": "Holding",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 19.16,
+        "net_return_pct": 3.6
     },
     {
         "id": "VERUS_20261225_143810",
@@ -11031,7 +11339,9 @@
         "adx": 64.82727056363545,
         "tv_rec": "STRONG_BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 520.0,
+        "net_return_pct": 3.6
     },
     {
         "id": "FORTE_20261225_143810",
@@ -11045,7 +11355,9 @@
         "adx": 36.331024733564426,
         "tv_rec": "BUY",
         "sector": "Savunma/Teknoloji",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 88.9,
+        "net_return_pct": 3.59
     },
     {
         "id": "ISATR_20261225_201357",
@@ -11059,7 +11371,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "DOHOL_20261225_201358",
@@ -11073,7 +11387,9 @@
         "adx": 35.75999981425034,
         "tv_rec": "BUY",
         "sector": "Holding",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 19.16,
+        "net_return_pct": 2.13
     },
     {
         "id": "ISATR_20261225_203520",
@@ -11087,7 +11403,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "DOHOL_20261225_203521",
@@ -11101,7 +11419,9 @@
         "adx": 35.75999981425034,
         "tv_rec": "BUY",
         "sector": "Holding",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 19.16,
+        "net_return_pct": 2.13
     },
     {
         "id": "ISATR_20261228_173800",
@@ -11115,7 +11435,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "HALKB_20261228_173803",
@@ -11129,7 +11451,9 @@
         "adx": 36.41652757380617,
         "tv_rec": "BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 41.2,
+        "net_return_pct": 3.59
     },
     {
         "id": "ISATR_20261229_001255",
@@ -11143,7 +11467,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "HALKB_20261229_001256",
@@ -11157,7 +11483,9 @@
         "adx": 36.41652757380617,
         "tv_rec": "BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "WIN",
+        "eod_close_price": 41.2,
+        "net_return_pct": 3.59
     },
     {
         "id": "ISATR_20261229_154156",
@@ -11171,7 +11499,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "FORTE_20261229_154157",
@@ -11185,7 +11515,9 @@
         "adx": 28.954046949529204,
         "tv_rec": "STRONG_BUY",
         "sector": "Savunma/Teknoloji",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 88.9,
+        "net_return_pct": 2.83
     },
     {
         "id": "KCAER_20261229_154157",
@@ -11199,7 +11531,9 @@
         "adx": 42.55773184617738,
         "tv_rec": "STRONG_BUY",
         "sector": "Demir-Çelik",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 10.81,
+        "net_return_pct": 1.98
     },
     {
         "id": "TTRAK_20261229_154158",
@@ -11213,7 +11547,9 @@
         "adx": 26.95891809400394,
         "tv_rec": "STRONG_BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 353.5,
+        "net_return_pct": 1.87
     },
     {
         "id": "YKBNK_20261229_154158",
@@ -11227,7 +11563,9 @@
         "adx": 36.3954906848588,
         "tv_rec": "STRONG_BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 34.64,
+        "net_return_pct": 0.93
     },
     {
         "id": "ISATR_20261229_215121",
@@ -11241,7 +11579,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "FORTE_20261229_215122",
@@ -11255,7 +11595,9 @@
         "adx": 28.9540469495292,
         "tv_rec": "STRONG_BUY",
         "sector": "Savunma/Teknoloji",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 88.9,
+        "net_return_pct": 2.83
     },
     {
         "id": "KCAER_20261229_215123",
@@ -11269,7 +11611,9 @@
         "adx": 42.55773184617738,
         "tv_rec": "STRONG_BUY",
         "sector": "Demir-Çelik",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 10.81,
+        "net_return_pct": 1.98
     },
     {
         "id": "TTRAK_20261229_215123",
@@ -11283,7 +11627,9 @@
         "adx": 26.95891809400394,
         "tv_rec": "STRONG_BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 353.5,
+        "net_return_pct": 1.87
     },
     {
         "id": "YKBNK_20261229_215124",
@@ -11297,7 +11643,9 @@
         "adx": 36.3954906848588,
         "tv_rec": "STRONG_BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 34.64,
+        "net_return_pct": 0.93
     },
     {
         "id": "ISATR_20261229_215643",
@@ -11311,7 +11659,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "FORTE_20261229_215644",
@@ -11325,7 +11675,9 @@
         "adx": 28.954046949529204,
         "tv_rec": "STRONG_BUY",
         "sector": "Savunma/Teknoloji",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 88.9,
+        "net_return_pct": 2.83
     },
     {
         "id": "KCAER_20261229_215644",
@@ -11339,7 +11691,9 @@
         "adx": 42.55773184617738,
         "tv_rec": "STRONG_BUY",
         "sector": "Demir-Çelik",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 10.81,
+        "net_return_pct": 1.98
     },
     {
         "id": "TTRAK_20261229_215645",
@@ -11353,7 +11707,9 @@
         "adx": 26.95891809400394,
         "tv_rec": "STRONG_BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 353.5,
+        "net_return_pct": 1.87
     },
     {
         "id": "YKBNK_20261229_215645",
@@ -11367,7 +11723,9 @@
         "adx": 36.3954906848588,
         "tv_rec": "STRONG_BUY",
         "sector": "Bankacılık",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 34.64,
+        "net_return_pct": 0.93
     },
     {
         "id": "ARDYZ_20261230_145733",
@@ -11381,7 +11739,9 @@
         "adx": 37.911912369115406,
         "tv_rec": "STRONG_BUY",
         "sector": "Teknoloji",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 52.65,
+        "net_return_pct": 0.29
     },
     {
         "id": "ISATR_20261230_145734",
@@ -11395,7 +11755,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "FORTE_20261230_145734",
@@ -11409,7 +11771,9 @@
         "adx": 27.565093091830555,
         "tv_rec": "BUY",
         "sector": "Savunma/Teknoloji",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 88.9,
+        "net_return_pct": 1.14
     },
     {
         "id": "TOASO_20261230_145741",
@@ -11423,7 +11787,9 @@
         "adx": 39.55787919094727,
         "tv_rec": "BUY",
         "sector": "Otomotiv",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 310.0,
+        "net_return_pct": 3.08
     },
     {
         "id": "ISATR_20261230_211306",
@@ -11437,7 +11803,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "FORTE_20261230_211306",
@@ -11451,7 +11819,9 @@
         "adx": 28.310037764769607,
         "tv_rec": "BUY",
         "sector": "Savunma/Teknoloji",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 88.9,
+        "net_return_pct": 1.08
     },
     {
         "id": "ISATR_20261230_212616",
@@ -11465,7 +11835,9 @@
         "adx": 76.12037122513168,
         "tv_rec": "BUY",
         "sector": "Genel Sanayi / Finans",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 4950000.0,
+        "net_return_pct": 0.0
     },
     {
         "id": "FORTE_20261230_212616",
@@ -11479,6 +11851,8 @@
         "adx": 28.310037764769607,
         "tv_rec": "BUY",
         "sector": "Savunma/Teknoloji",
-        "status": "OPEN"
+        "status": "EOD_CLOSE",
+        "eod_close_price": 88.9,
+        "net_return_pct": 1.08
     }
 ]
